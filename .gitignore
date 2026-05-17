@@ -1,0 +1,25 @@
+# Compiled files
+target/
+*.class
+
+# IDE files
+.vscode/
+.github/
+.settings/
+.idea/
+*.iml
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other files
+*.py
+[_]*.md
+*.sql
