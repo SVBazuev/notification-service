@@ -1,13 +1,11 @@
 package edu.example.service;
 
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.stereotype.Service;
 
 import edu.example.dto.NotificationOperation;
 import edu.example.dto.NotificationRequest;
 
 @Slf4j
-@Service
 public class LoggingEmailSender implements EmailSender {
     @Override
     public void send(NotificationRequest request) {
