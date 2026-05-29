@@ -20,6 +20,7 @@ logs/
 Thumbs.db
 
 # Other files
+*.ps1
 *.py
 [_]*.md
 *.sql
